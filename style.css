@@ -1,0 +1,135 @@
+/* ============================ 🌈 BODY / BACKGROUND ============================ */
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    background: linear-gradient(135deg, #ffe6fa 0%, #ffe6fe 100%);
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    color: rgb(19, 17, 17);
+    min-height: 100vh;
+    display: block;
+    position: relative;
+    overflow-x: hidden;
+    overflow-y: hidden;
+  }
+  
+  body, h1, h2, h3, p, button, .question, .options button, #timer, #progress, #scoreDisplay, #resultTitle {
+    font-weight: 700 !important;
+  }
+  
+  body::before,
+  body::after {
+    content: "🌸 × 🌼 − 🍬 + 💛 ÷ 🐻 × 🌸 − 🌼 + 🐻 ÷";
+    position: absolute;
+    font-size: 48px;
+    opacity: 0.18;
+    letter-spacing: 20px;
+    animation: float 12s linear infinite;
+    white-space: nowrap;
+    pointer-events: none;
+  }
+  
+  body::before { top: 5%; left: -40%; }
+  body::after { bottom: 5%; right: -40%; animation-direction: reverse; }
+  
+  @keyframes float {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(450px); }
+  }
+  
+  /* ============================ 🟣 SCREEN CONTAINER ============================ */
+  .screen {
+    display: none;
+    width: 90%;
+    max-width: 550px;
+    margin: 40px auto;
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.30);
+    backdrop-filter: blur(14px);
+    border-radius: 25px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+    position: relative;
+  }
+  
+  .active { display: block; }
+  
+  /* ============================ 💗 BUTTON STYLE ============================ */
+  button {
+    padding: 14px 22px;
+    margin: 10px;
+    border: none;
+    background: linear-gradient(135deg, #ff9add, #ffd2f7);
+    color: rgb(48, 43, 43);
+    border-radius: 16px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.25s ease;
+    box-shadow: 0 5px 12px rgba(255, 158, 219, 0.4);
+  }
+  
+  button:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 20px rgba(255, 158, 219, 0.55);
+  }
+  
+  /* ============================ 💛 QUESTION TEXT (Pink–Gold Style) ============================ */
+  .question {
+    font-size: 34px;
+    margin: 25px 0;
+    font-weight: 900;
+    background: linear-gradient(135deg, #ff7ecb, #ffd88c);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 0 0 12px rgba(255, 167, 214, 0.5),
+                 0 0 20px rgba(255, 200, 130, 0.35);
+  }
+  
+  /* ============================ 🍬 OPTION BUTTONS ============================ */
+  .options button {
+    display: block;
+    width: 85%;
+    margin: 12px auto;
+    background: rgba(240, 230, 230, 0.9);
+    color: rgb(197, 159, 159);
+    border: 2px solid #ff9add;
+    font-size: 20px;
+  }
+  
+  .options button:hover {
+    background: #ff9add;
+    color: rgb(14, 12, 12);
+    transform: translateY(-3px);
+  }
+  
+  /* ============================ 🌟 TIME & PROGRESS ============================ */
+  #progress, #timer {
+    font-size: 20px;
+    margin: 10px 0;
+    color: #0f0e0e;
+  }
+  
+  /* ============================ ⭐ SCORE SCROLL AREA ============================ */
+  #detail {
+    max-height: 300px;
+    overflow-y: auto;
+    padding: 10px;
+    border-radius: 12px;
+    background: rgba(179, 160, 160, 0.25);
+  }
+  
+  /* ============================ 🧸 TEDDY BEAR ============================ */
+  .bear-right {
+    position: absolute;
+    right: 10px;
+    top: -20px;
+    font-size: 95px;
+    animation: bearFloat 3s ease-in-out infinite;
+    pointer-events: none;
+  }
+  
+  @keyframes bearFloat {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+    100% { transform: translateY(0); }
+  }
+  

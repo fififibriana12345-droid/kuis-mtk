@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Game Matematika SD</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<audio id="bgm" src="bg.mp3" loop></audio>
+<audio id="win" src="win.mp3"></audio>
+<audio id="timeup" src="timeup.mp3"></audio>
+
+<div id="home" class="screen active">
+    <h1>Game Matematika SD</h1>
+    <p>Pilih Kategori</p>
+    <button onclick="selectCategory('add')">Penjumlahan</button>
+    <button onclick="selectCategory('sub')">Pengurangan</button>
+    <button onclick="selectCategory('mul')">Perkalian</button>
+    <button onclick="selectCategory('div')">Pembagian</button>
+</div>
+
+<div id="level" class="screen">
+    <h2>Pilih Level</h2>
+    <button onclick="startGame('easy')">Mudah</button>
+    <button onclick="startGame('medium')">Sedang</button>
+    <button onclick="startGame('hard')">Sulit</button>
+</div>
+
+<div id="play" class="screen">
+    <h2 id="timer">Waktu: 00:00</h2>
+    <div class="question" id="question"></div>
+    <div class="options" id="options"></div>
+    <p id="progress"></p>
+</div>
+
+<div id="result" class="screen">
+    <h1 id="resultTitle"></h1>
+    <h2 id="scoreDisplay"></h2>
+    <div id="detail"></div>
+    <button onclick="goHome()">Kembali ke Menu</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
